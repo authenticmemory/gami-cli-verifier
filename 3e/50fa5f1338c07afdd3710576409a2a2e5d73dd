@@ -1,0 +1,50 @@
+README.md
+  s_58d0a9863c81dd::t_8c8d8907268bea 135
+tsup.config.ts
+  s_58d0a9863c81dd::t_3fc552c755b550 1-2
+NOTICE
+  s_58d0a9863c81dd::t_51053a69755bdf 1
+  s_58d0a9863c81dd::t_e489f034983d07 2-4
+  s_58d0a9863c81dd::t_f499cf9fd4e71b 5-14
+CONTRIBUTING.md
+  h_10c93bba641ef0 2-3
+  s_58d0a9863c81dd::t_588d9dd454e261 1,4-153
+package.json
+  s_58d0a9863c81dd::t_992b6e59ed934d 14
+  h_10c93bba641ef0 4
+commitlint.config.js
+  s_58d0a9863c81dd::t_3fc552c755b550 1-2
+jest.config.js
+  s_58d0a9863c81dd::t_3fc552c755b550 1-2
+LICENSE
+  s_b721a03c9b9956::t_7e4ddd072fb86f 2-4,6,8-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3e50fa5f1338c07afdd3710576409a2a2e5d73dd",
+  "prompts": {},
+  "humans": {
+    "h_10c93bba641ef0": {
+      "author": "Peter Van Garderen <vangarderen.peter@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_58d0a9863c81dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83376640-bc48-40d8-82ac-098d5376f66a",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Peter Van Garderen <vangarderen.peter@gmail.com>"
+    },
+    "s_b721a03c9b9956": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9c88a494-6d1e-431d-93a2-1905af5a960e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Peter Van Garderen <vangarderen.peter@gmail.com>"
+    }
+  }
+}
