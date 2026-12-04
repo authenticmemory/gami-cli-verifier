@@ -132,4 +132,4 @@ verification procedure.
 
 ## License
 
-MIT
+[Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for the copyright notice.
