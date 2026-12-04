@@ -1,7 +1,7 @@
 {
     "name": "@authenticmemory/gami",
     "version": "0.4.3",
-    "description": "Independent command-line verifier for GAMI Proof Records.",
+    "description": "Independent command-line verifier for Authentic Memory Proof Records.",
     "keywords": [
         "archives",
         "gami-verify",
@@ -11,7 +11,7 @@
     ],
     "homepage": "https://github.com/authenticmemory/gami-cli-verifier#readme",
     "bugs": "https://github.com/authenticmemory/gami-cli-verifier/issues",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "author": "Chijioke Ugwuanyi <cugwuanyi@authenticmemory.org>",
     "repository": {
         "type": "git",
